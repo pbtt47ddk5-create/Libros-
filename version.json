@@ -1,9 +1,9 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "notes": [
-    "Centro de aprendizaje con ejercicios tipo test, escritura y traducción inversa.",
-    "Sesiones de 5, 10 o 20 preguntas con resultados y repaso de errores.",
-    "Filtro por libro, estadísticas de vocabulario y errores pendientes.",
-    "Práctica sin conexión con vocabulario guardado; los errores vuelven al calendario de repaso."
+    "Lectura en voz alta desde la posición actual: párrafo, capítulo o capítulos consecutivos.",
+    "Pausa, reanudación, avance y retroceso entre párrafos.",
+    "Velocidad de 0.6× a 1.5×, voces inglesas disponibles y selección de acento.",
+    "Resaltado del párrafo y seguimiento de palabra cuando la voz emite eventos de sincronización."
   ]
 }
