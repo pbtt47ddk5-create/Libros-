@@ -1,9 +1,9 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "notes": [
-    "Lectura en voz alta desde la posición actual: párrafo, capítulo o capítulos consecutivos.",
-    "Pausa, reanudación, avance y retroceso entre párrafos.",
-    "Velocidad de 0.6× a 1.5×, voces inglesas disponibles y selección de acento.",
-    "Resaltado del párrafo y seguimiento de palabra cuando la voz emite eventos de sincronización."
+    "Estadísticas locales: tiempo de lectura diario, semanal y mensual, racha y calendario.",
+    "Objetivos diarios y semanales configurables.",
+    "Copia completa de contenido importado, marcadores, progreso, vocabulario, historial, actividad y preferencias.",
+    "Restauración validada con confirmación y escritura conjunta de la biblioteca y el diccionario."
   ]
 }
