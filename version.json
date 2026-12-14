@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "notes": [
-    "Traducción de frases seleccionadas y búsqueda manual de palabras o expresiones.",
-    "Contexto del libro con traducción bajo petición explícita.",
-    "Categoría gramatical, posibles formas base y ejemplos del diccionario; traducción de ejemplos bajo petición.",
-    "Historial local de consultas y conservación de información ampliada en el diccionario."
+    "Centro de aprendizaje con ejercicios tipo test, escritura y traducción inversa.",
+    "Sesiones de 5, 10 o 20 preguntas con resultados y repaso de errores.",
+    "Filtro por libro, estadísticas de vocabulario y errores pendientes.",
+    "Práctica sin conexión con vocabulario guardado; los errores vuelven al calendario de repaso."
   ]
 }
