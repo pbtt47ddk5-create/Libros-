@@ -1,9 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "notes": [
-    "Importación EPUB con límites de descompresión, comprobación de cabeceras y prevención de duplicados.",
-    "Menos cálculos por desplazamiento y menos escrituras redundantes de progreso.",
-    "Actualizaciones con archivos versionados y validación conjunta de HTML, CSS y JavaScript; opción de recarga sin borrar datos.",
-    "Diagnóstico de almacenamiento y mensajes de importación más claros."
+    "Subrayado de toda la selección durante la traducción.",
+    "Las expresiones guardadas quedan subrayadas en el lector, incluso entre párrafos, y respetan el ajuste de subrayados.",
+    "Conservación de palabras, libros y progreso existentes."
   ]
 }

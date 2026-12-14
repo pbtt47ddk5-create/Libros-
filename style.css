@@ -23,3 +23,5 @@ body.sepia{color-scheme:light;--bg:#f4ead6;--ink:#463c2d;--muted:#776c57;--panel
 
 /* Release 1.2.0 */
 #refreshApp,#checkStorage{margin-top:8px;width:100%}#reader .reader-toolbar{overscroll-behavior-x:contain}#status:not(:empty){padding:8px 10px;border-radius:10px;background:var(--panel)}.book-cover-button:focus-visible{outline-offset:4px}#storageStatus{overflow-wrap:anywhere}
+/* Release 1.2.1 — continuous phrase underlining */
+#reading .phrase-known{text-decoration:underline;text-decoration-color:#9c7946;text-decoration-thickness:1.5px;text-underline-offset:.18em;text-decoration-skip-ink:none}body.dark #reading .phrase-known{text-decoration-color:#efca8a}body.no-highlights #reading .phrase-known{text-decoration:none}#reading .phrase-active{text-decoration:underline;text-decoration-color:#bf8b3c;text-decoration-thickness:2px;text-underline-offset:.18em;background:#edc68145;text-decoration-skip-ink:none}::highlight(active-phrase){background-color:#edc68166;text-decoration:underline;text-decoration-color:#bf8b3c;text-decoration-thickness:2px}#reading ::selection{background:#edc68188;text-decoration:underline}
