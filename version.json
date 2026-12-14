@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "notes": [
-    "Centro de actualizaciones con versión instalada y última disponible.",
-    "Comprobación manual y automática de nuevas versiones.",
-    "Actualización sin reinstalar ni eliminar datos locales.",
-    "Mejoras de lectura de la versión 0.2: tamaño de letra, márgenes y pantalla completa."
+    "Nueva pestaña Ajustes: actualizaciones, preferencias de lectura, privacidad y copias del vocabulario.",
+    "Tema claro, sepia, oscuro o automático; tamaño de letra y vista previa.",
+    "Repaso con tarjetas, clasificación de vocabulario y calendario de repaso local.",
+    "Pronunciación británica o americana y opción de ocultar el subrayado de palabras."
   ]
 }
