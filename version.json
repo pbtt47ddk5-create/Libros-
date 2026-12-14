@@ -1,9 +1,9 @@
 {
-  "version": "0.9.0",
+  "version": "1.0.0",
   "notes": [
-    "Estadísticas locales: tiempo de lectura diario, semanal y mensual, racha y calendario.",
-    "Objetivos diarios y semanales configurables.",
-    "Copia completa de contenido importado, marcadores, progreso, vocabulario, historial, actividad y preferencias.",
-    "Restauración validada con confirmación y escritura conjunta de la biblioteca y el diccionario."
+    "Biblioteca rediseñada con cuadrícula de portadas, lista, buscador y ordenación.",
+    "Portadas extraídas del EPUB: metadatos EPUB 2/3, guía de portada y páginas de portada compatibles.",
+    "Recuperación de portada para libros existentes sin modificar texto, progreso o marcadores; selección manual de imagen.",
+    "Navegación más clara, mejoras visuales y comprobación de archivos de versión durante las actualizaciones."
   ]
 }
