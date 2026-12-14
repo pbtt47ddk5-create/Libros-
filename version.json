@@ -1,0 +1,9 @@
+{
+  "version": "0.3.0",
+  "notes": [
+    "Centro de actualizaciones con versión instalada y última disponible.",
+    "Comprobación manual y automática de nuevas versiones.",
+    "Actualización sin reinstalar ni eliminar datos locales.",
+    "Mejoras de lectura de la versión 0.2: tamaño de letra, márgenes y pantalla completa."
+  ]
+}
