@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "notes": [
-    "Lectura por páginas o desplazamiento continuo; botones y gesto horizontal.",
-    "Marcadores de lectura y recuperación por palabra y párrafo.",
-    "Progreso del libro y acceso rápido a continuar leyendo.",
-    "Portadas EPUB compatibles e índice basado en el EPUB cuando está disponible."
+    "Traducción de frases seleccionadas y búsqueda manual de palabras o expresiones.",
+    "Contexto del libro con traducción bajo petición explícita.",
+    "Categoría gramatical, posibles formas base y ejemplos del diccionario; traducción de ejemplos bajo petición.",
+    "Historial local de consultas y conservación de información ampliada en el diccionario."
   ]
 }
