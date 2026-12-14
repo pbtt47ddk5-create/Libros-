@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "notes": [
-    "Biblioteca rediseñada con cuadrícula de portadas, lista, buscador y ordenación.",
-    "Portadas extraídas del EPUB: metadatos EPUB 2/3, guía de portada y páginas de portada compatibles.",
-    "Recuperación de portada para libros existentes sin modificar texto, progreso o marcadores; selección manual de imagen.",
-    "Navegación más clara, mejoras visuales y comprobación de archivos de versión durante las actualizaciones."
+    "Rediseño editorial de la biblioteca: paleta azul noche y arena, tipografía de libro y portadas protagonistas.",
+    "Portadas de referencia por ISBN, incluidas las primeras ediciones estadounidenses de los tres primeros Harry Potter; se distingue la edición de referencia de la portada local.",
+    "Recuperación múltiple de portadas desde EPUB y detección ampliada de imágenes internas; mantiene texto y progreso.",
+    "Número de versión visible en la cabecera y comprobación al abrir Ajustes."
   ]
 }

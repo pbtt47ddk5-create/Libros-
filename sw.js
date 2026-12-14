@@ -1,4 +1,4 @@
-const VERSION='1.0.0',CACHE='readenglish-v10',ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon-192.png','./icon.svg'];
+const VERSION='1.1.0',CACHE='readenglish-v11',ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon-192.png','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{await c.addAll(ASSETS.map(a=>new Request(a,{cache:'reload'})));let app=await c.match('./app.js');if(!app||!(await app.text()).includes("APP_VERSION='"+VERSION+"'")){await caches.delete(CACHE);throw Error('Release files not ready')}}).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('readenglish-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('message',e=>{if(e.data?.type==='GET_VERSION')e.ports[0]?.postMessage({version:VERSION});if(e.data?.type==='SKIP_WAITING')e.waitUntil(self.skipWaiting())});
