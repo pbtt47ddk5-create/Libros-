@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "notes": [
-    "Subrayado de toda la selección durante la traducción.",
-    "Las expresiones guardadas quedan subrayadas en el lector, incluso entre párrafos, y respetan el ajuste de subrayados.",
-    "Conservación de palabras, libros y progreso existentes."
+    "122 expresiones verbales frecuentes con definiciones inglesas, traducciones y ejemplos bilingües disponibles sin conexión.",
+    "Detección al tocar cualquier palabra de expresiones contiguas y verbos separables con pronombres; reconocimiento de flexiones regulares e irregulares.",
+    "Elección de acepción, consulta de palabra individual y subrayado de la expresión detectada. La detección es heurística; no determina automáticamente el sentido contextual."
   ]
 }
