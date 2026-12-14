@@ -1,9 +1,9 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "notes": [
-    "Nueva pestaña Ajustes: actualizaciones, preferencias de lectura, privacidad y copias del vocabulario.",
-    "Tema claro, sepia, oscuro o automático; tamaño de letra y vista previa.",
-    "Repaso con tarjetas, clasificación de vocabulario y calendario de repaso local.",
-    "Pronunciación británica o americana y opción de ocultar el subrayado de palabras."
+    "Lectura por páginas o desplazamiento continuo; botones y gesto horizontal.",
+    "Marcadores de lectura y recuperación por palabra y párrafo.",
+    "Progreso del libro y acceso rápido a continuar leyendo.",
+    "Portadas EPUB compatibles e índice basado en el EPUB cuando está disponible."
   ]
 }
